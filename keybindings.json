@@ -1,0 +1,119 @@
+// Place your key bindings in this file to override the defaults
+[
+    // ====================================================================
+    // NEO-TREE / FILE EXPLORER (AstroNvim: <Leader>e / <Leader>o)
+    // Fixed syntax typos: removed the trailing single quote from !inChat
+    // ====================================================================
+    {
+        "key": "space e",
+        "command": "workbench.action.toggleSidebarVisibility",
+        "when": "editorTextFocus && vim.mode == 'Normal' && !inputFocus && !inChat"
+    },
+    {
+        "key": "space o",
+        "command": "workbench.files.action.focusFilesExplorer",
+        "when": "editorTextFocus && vim.mode == 'Normal' && !inputFocus && !inChat"
+    },
+    {
+        "key": "space c",
+        "command": "workbench.action.closeActiveEditor",
+        "when": "editorTextFocus && vim.mode == 'Normal' && !inputFocus && !inChat"
+    },
+    // ====================================================================
+    // FULL WORKSPACE NAVIGATION (Ctrl + h,j,k,l across all sidebars & panels)
+    // ====================================================================
+    // Move LEFT: Always checks if it needs to open/focus the Primary Sidebar (Explorer)
+    {
+        "key": "ctrl+h",
+        "command": "workbench.action.focusSideBar"
+    },
+    // Move RIGHT: Always focuses the Auxiliary Bar (where Copilot Chat or Outline sits)
+    {
+        "key": "ctrl+l",
+        "command": "workbench.action.focusAuxiliaryBar"
+    },
+    // Move DOWN: Always jumps down into the Bottom Panel (Terminal, Output, Debug)
+    {
+        "key": "ctrl+j",
+        "command": "workbench.action.focusPanel"
+    },
+    // Move UP: Return focus to your main center Code Editor Group from any panel
+    {
+        "key": "ctrl+k",
+        "command": "workbench.action.focusActiveEditorGroup"
+    },
+    // ====================================================================
+    // SIMPLIFIED FOCUS NAVIGATION (Ctrl + h,j,k,l anywhere across panes)
+    // ====================================================================
+    {
+        "key": "ctrl+h",
+        "command": "workbench.action.navigateLeft"
+    },
+    {
+        "key": "ctrl+l",
+        "command": "workbench.action.navigateRight"
+    },
+    {
+        "key": "ctrl+j",
+        "command": "workbench.action.navigateDown"
+    },
+    {
+        "key": "ctrl+k",
+        "command": "workbench.action.navigateUp"
+    },
+    // ====================================================================
+    // TOGGLE TERMINAL (AstroNvim: F6 or Ctrl + \)
+    // ====================================================================
+    {
+        "key": "f6",
+        "command": "workbench.action.terminal.toggleTerminal"
+    },
+    {
+        "key": "ctrl+\\",
+        "command": "workbench.action.terminal.toggleTerminal"
+    },
+    // ====================================================================
+    // FILE MANAGEMENT INSIDE EXPLORER SIDEBAR
+    // Duplicate clean rules removed; only one copy of each remaining
+    // ====================================================================
+    {
+        "key": "j",
+        "command": "list.focusDown",
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "k",
+        "command": "list.focusUp",
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "h",
+        "command": "list.collapse",
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "l",
+        "command": "list.select",
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "a",
+        "command": "explorer.newFile",
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "shift+a",
+        "command": "explorer.newFolder",
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "d",
+        "command": "deleteFile",
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "r",
+        "command": "renameFile",
+        "when": "filesExplorerFocus && !inputFocus"
+    }
+]

@@ -1,0 +1,117 @@
+{
+    "vim.leader": "<space>",
+    "vim.useCtrlKeys": true,
+    "vim.hlsearch": true,
+    "vim.useSystemClipboard": true,
+    "vim.insertModeKeyBindings": [
+        {
+            "before": [
+                "j",
+                "k"
+            ],
+            "after": [
+                "<Esc>"
+            ]
+        }
+    ],
+    "vim.normalModeKeyBindingsNonRecursive": [
+        {
+            "before": [
+                "<space>"
+            ],
+            "commands": [
+                "whichkey.show"
+            ]
+        }
+    ],
+    "whichkey.bindings": [
+        {
+            "key": "e",
+            "name": "Toggle Explorer",
+            "type": "command",
+            "command": "workbench.action.toggleSidebarVisibility"
+        },
+        {
+            "key": "o",
+            "name": "Focus Explorer Pane",
+            "type": "command",
+            "command": "workbench.files.action.focusFilesExplorer"
+        },
+        {
+            "key": "c",
+            "name": "Close Buffer/Tab",
+            "type": "command",
+            "command": "workbench.action.closeActiveEditor"
+        },
+        {
+            "key": "f",
+            "name": "+Find/Telescope",
+            "type": "bindings",
+            "bindings": [
+                {
+                    "key": "f",
+                    "name": "Find Files",
+                    "type": "command",
+                    "command": "workbench.action.quickOpen"
+                },
+                {
+                    "key": "g",
+                    "name": "Live Grep (Text Search)",
+                    "type": "command",
+                    "command": "workbench.action.findInFiles"
+                }
+            ]
+        },
+        {
+            "key": "b",
+            "name": "+Buffers",
+            "type": "bindings",
+            "bindings": [
+                {
+                    "key": "a",
+                    "name": "Switch to last active tab",
+                    "type": "command",
+                    "command": "workbench.action.openPreviousRecentlyUsedEditorInGroup"
+                },
+                {
+                    "key": "b",
+                    "name": "List Open Buffers",
+                    "type": "command",
+                    "command": "workbench.action.showAllEditors"
+                },
+                {
+                    "key": "d",
+                    "name": "Close current buffer",
+                    "type": "command",
+                    "command": "workbench.action.closeActiveEditor"
+                },
+                {
+                    "key": "l",
+                    "name": "Next buffer",
+                    "type": "command",
+                    "command": "workbench.action.nextEditor"
+                },
+                {
+                    "key": "h",
+                    "name": "Previous buffer",
+                    "type": "command",
+                    "command": "workbench.action.previousEditor"
+                }
+            ]
+        },
+        {
+            "key": "t",
+            "name": "+Terminal",
+            "type": "bindings",
+            "bindings": [
+                {
+                    "key": "h",
+                    "name": "Horizontal Terminal (Bottom)",
+                    "type": "command",
+                    "command": "workbench.action.terminal.toggleTerminal"
+                }
+            ]
+        },
+    ],
+    "chat.viewSessions.orientation": "stacked",
+}
